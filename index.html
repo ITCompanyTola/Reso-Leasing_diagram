@@ -22,11 +22,11 @@
 <link rel="preload" as="image" href="assets/img/hero-scene.webp" imagesrcset="assets/img/hero-scene-1200.webp 1200w, assets/img/hero-scene-1800.webp 1800w, assets/img/hero-scene.webp 2400w" imagesizes="(max-width: 1023px) 900px, 108vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-cyrillic-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/marck-script-cyrillic-400-normal.woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=51d0661b">
+<link rel="stylesheet" href="assets/css/style.css?v=54f56f7b">
 <script defer src="assets/js/morphdom.min.js?v=6b42cf4c"></script>
 <script defer src="assets/js/runtime.js?v=b7d13a0d"></script>
 <script defer src="assets/js/config.js"></script>
-<script defer src="assets/js/app.js?v=0dc6d4ed"></script>
+<script defer src="assets/js/app.js?v=8614e603"></script>
 <style>.boot{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;box-sizing:border-box;text-align:center;color:#EFE7DA;font-family:"Cormorant Garamond",Georgia,serif;opacity:0;animation:boot-in .5s ease .8s forwards}.boot p{margin:0}.boot-k{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#CFC3B1}.boot-t{font-size:clamp(30px,6vw,56px);letter-spacing:.08em;text-transform:uppercase;line-height:1.15}.boot-t span{display:block;color:#E9C979;text-transform:none;letter-spacing:.02em}@keyframes boot-in{to{opacity:1}}</style>
 <noscript><style>.boot{opacity:1;animation:none}</style></noscript>
 </head>
@@ -292,21 +292,24 @@
                 <div class="s-select">
                   <select id="s-dept" data-dc-onchange="onSeat">
                     <option value="" data-dc-bool-selected="ssel.none">Мой департамент…</option>
-                    <option value="РУК" data-dc-bool-selected="ssel.k0">Руководство</option>
-                    <option value="КД" data-dc-bool-selected="ssel.k1">Коммерческий (КД)</option>
-                    <option value="ЮД" data-dc-bool-selected="ssel.k2">Юридический (ЮД)</option>
-                    <option value="ФД" data-dc-bool-selected="ssel.k3">Финансовый (ФД)</option>
-                    <option value="HR" data-dc-bool-selected="ssel.k4">Персонал (HR)</option>
-                    <option value="ДЭБ" data-dc-bool-selected="ssel.k5">Экономическая безопасность (ДЭБ)</option>
-                    <option value="ДРК" data-dc-bool-selected="ssel.k6">Работа с клиентами (ДРК)</option>
-                    <option value="ДИТ" data-dc-bool-selected="ssel.k7">ИТ (ДИТ)</option>
-                    <option value="ДИИ" data-dc-bool-selected="ssel.k8">Изъятое имущество (ДИИ)</option>
-                    <option value="ДК" data-dc-bool-selected="ssel.k9">Комплаенс (ДК)</option>
-                    <option value="ДР" data-dc-bool-selected="ssel.k10">Риски (ДР)</option>
-                    <option value="ДРБ" data-dc-bool-selected="ssel.k11">Развитие бизнеса (ДРБ)</option>
-                    <option value="СФ" data-dc-bool-selected="ssel.k12">Селект-Финанс</option>
-                    <option value="АВТ" data-dc-bool-selected="ssel.k13">Авторелиз</option>
-                    <option value="РКК" data-dc-bool-selected="ssel.k14">РКК</option>
+                    <option value="РУКД" data-dc-bool-selected="ssel.k0">Руководство директора</option>
+                    <option value="РУКЗ" data-dc-bool-selected="ssel.k1">Руководство заместители</option>
+                    <option value="РДКД" data-dc-bool-selected="ssel.k2">РД КД</option>
+                    <option value="РДДЭБ" data-dc-bool-selected="ssel.k3">РД ДЭБ</option>
+                    <option value="КД" data-dc-bool-selected="ssel.k4">КД</option>
+                    <option value="ЮД" data-dc-bool-selected="ssel.k5">ЮД</option>
+                    <option value="ФД" data-dc-bool-selected="ssel.k6">ФД</option>
+                    <option value="HR" data-dc-bool-selected="ssel.k7">HR</option>
+                    <option value="ДЭБ" data-dc-bool-selected="ssel.k8">ДЭБ</option>
+                    <option value="ДРК" data-dc-bool-selected="ssel.k9">ДРК</option>
+                    <option value="ДИТ" data-dc-bool-selected="ssel.k10">ДИТ</option>
+                    <option value="ДИИ" data-dc-bool-selected="ssel.k11">ДИИ</option>
+                    <option value="ДК" data-dc-bool-selected="ssel.k12">ДК</option>
+                    <option value="ДР" data-dc-bool-selected="ssel.k13">ДР</option>
+                    <option value="ДРБ" data-dc-bool-selected="ssel.k14">ДРБ</option>
+                    <option value="СФ" data-dc-bool-selected="ssel.k15">Селект-Финанс</option>
+                    <option value="АВТ" data-dc-bool-selected="ssel.k16">Авторелиз</option>
+                    <option value="РКК" data-dc-bool-selected="ssel.k17">РКК</option>
                   </select>
                 </div>
               </div>

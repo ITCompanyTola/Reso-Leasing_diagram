@@ -639,3 +639,8 @@ html,body,body *,svg text{font-variant-numeric:lining-nums !important;font-featu
 .c-deadline b{font-weight:600}
 .zbox.is-full[data-z="map"] .zstage{width:min(100vw,calc((100vh - 70px) * 1.2))}
 .zbox.is-full[data-z="map"] .zstage{width:min(100vw,calc((100vh - 70px) * 1.47))}
+.tbl.lead .tbl-l{white-space:normal;text-align:center;font-size:clamp(7px,.72vw,9px);line-height:1.05;max-width:92%;overflow:visible}
+.lead-legend{display:none;margin:10px 0 0 !important;font-size:15px;line-height:1.5;color:#5a4c3f}
+.lead-legend b{color:#2E2721}
+@media (max-width:639px){ .lead-legend{display:block} }
+.tbl.xlong .tbl-l{font-size:clamp(6px,.62vw,8px);max-width:86%}
