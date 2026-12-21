@@ -644,3 +644,15 @@ html,body,body *,svg text{font-variant-numeric:lining-nums !important;font-featu
 .lead-legend b{color:#2E2721}
 @media (max-width:639px){ .lead-legend{display:block} }
 .tbl.xlong .tbl-l{font-size:clamp(6px,.62vw,8px);max-width:86%}
+/* запрет принудительной «тёмной темы» браузеров (Chrome/Android, MIUI и т. п.) - цвета везде одинаковые */
+:root{color-scheme:only light}
+.btn-gold{white-space:nowrap;background-color:#D9B15F}
+@media (max-width:400px){ .btn-gold{letter-spacing:.14em;padding:14px 22px} }
+@media (max-width:360px){ .btn-gold{letter-spacing:.1em;padding:14px 18px;font-size:14px} }
+/* программа вечера */
+.g-sched-row{padding:11px 20px}
+.g-sched-t{font-size:24px}
+.g-sched-d{font-size:18px}
+.g-sched-note{margin:0;padding:10px 16px 14px;border-top:1px dashed #8a7a66;font-size:15px;font-style:italic;color:#6b5d4f;text-align:center}
+@media (min-width:640px){ .g-sched-row{grid-template-columns:84px 1fr;padding:10px 30px} }
+.k-urgent{max-width:640px;margin:22px auto 0 !important;padding:12px 16px;border-left:2px solid #9B2C22;background:rgba(155,44,34,.07);font-size:17px;text-align:left}
